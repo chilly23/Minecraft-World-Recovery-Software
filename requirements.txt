@@ -1,0 +1,2 @@
+ccl-chromium-reader==0.4.0
+nbtlib==2.0.4
